@@ -205,6 +205,10 @@ async def root():
 async def get_packaging_recommendations(product_data: ProductInput):
     """Get sustainable packaging recommendations for a product"""
     try:
+        # Validate fragility level
+        if product_data.fragility not in ["low", "medium", "high"]:
+            raise HTTPException(status_code=404, detail="Invalid fragility level. Must be 'low', 'medium', or 'high'")
+            
         # Store product data in database
         await db.products.insert_one(product_data.dict())
         
@@ -233,6 +237,10 @@ async def get_packaging_recommendations(product_data: ProductInput):
         
         return response
         
+    except HTTPException as e:
+        # Re-raise HTTP exceptions with their original status code
+        logger.error(f"Error generating recommendations: {e.status_code}: {e.detail}")
+        raise
     except Exception as e:
         logger.error(f"Error generating recommendations: {str(e)}")
         raise HTTPException(status_code=500, detail="Error generating recommendations")
