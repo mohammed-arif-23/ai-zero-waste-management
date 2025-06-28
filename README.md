@@ -133,11 +133,4 @@ ai-zero-waste-management/
 
 ---
 
-<div align="center">
 
-**Made with ❤️ for a sustainable future**
-
-[![GitHub stars](https://img.shields.io/github/stars/mohammed-arif-23/ai-zero-waste-management?style=social)](https://github.com/mohammed-arif-23/ai-zero-waste-management)
-[![GitHub forks](https://img.shields.io/github/forks/mohammed-arif-23/ai-zero-waste-management?style=social)](https://github.com/mohammed-arif-23/ai-zero-waste-management)
-
-</div>
