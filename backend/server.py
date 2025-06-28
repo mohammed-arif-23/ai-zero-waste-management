@@ -143,6 +143,19 @@ PACKAGING_MATERIALS = [
         "biodegradable": True,
         "recycled_content": 90,
         "description": "Cost-effective option for non-fragile items"
+    },
+    {
+        "id": "mushroom_packaging",
+        "name": "Mushroom-Based Foam",
+        "sustainability_score": 95,
+        "cost_per_unit": 0.22,
+        "co2_footprint": 0.003,
+        "suitable_for": ["high", "medium"],
+        "material": "Mycelium composite",
+        "recyclable": False,
+        "biodegradable": True,
+        "recycled_content": 0,
+        "description": "Grown from mushroom roots, provides excellent cushioning for fragile items"
     }
 ]
 
