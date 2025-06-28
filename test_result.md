@@ -174,8 +174,8 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Zero-Waste Packaging API with recommendation engine"
-    - "Packaging materials database and recommendation logic"
+    - "React app with product input form and recommendation display"
+    - "Data visualization with Recharts for environmental impact"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
