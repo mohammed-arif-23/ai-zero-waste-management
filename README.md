@@ -5,11 +5,10 @@
 [![React](https://img.shields.io/badge/React-19.0.0-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110.1-green?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![Python](https://img.shields.io/badge/Python-3.13+-yellow?style=for-the-badge&logo=python)](https://python.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-✓-blue?style=for-the-badge&logo=typescript)](https://typescriptlang.org/)
 
 ## ✨ Features
 
-- 🤖 **AI-Powered Recommendations** - Smart suggestions based on product characteristics
+- **Rule-based recommendations** grouped by product characteristics
 - 🌍 **Environmental Impact Analysis** - Real-time CO2 savings and waste reduction calculations
 - 📦 **Sustainable Materials Database** - 6+ eco-friendly packaging options
 - 🎯 **Fragility Assessment** - Tailored recommendations for different product types
@@ -21,10 +20,20 @@
 | Frontend | Backend |
 |----------|---------|
 | React 19 | FastAPI |
-| TypeScript | Python 3.13+ |
+| JavaScript | Python 3.13+ |
 | Tailwind CSS | Pydantic |
 | Recharts | Motor (MongoDB) |
 | Axios | Uvicorn |
+
+## Request flow
+
+```mermaid
+flowchart LR
+    UI["React product form"] --> API["FastAPI validates input"]
+    API --> Rules["Packaging rules and cost estimates"]
+    API --> DB["MongoDB product and recommendation history"]
+    Rules --> Result["Recommendations returned to the form"]
+```
 
 ## 📦 Supported Materials
 
